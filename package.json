@@ -1,0 +1,1 @@
+{"name":"friends-messenger","private":true,"workspaces":["server"],"scripts":{"test":"npm test -w server","start:server":"npm start -w server"}}
