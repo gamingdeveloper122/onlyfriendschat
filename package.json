@@ -1,1 +1,1 @@
-{"name":"friends-messenger","private":true,"workspaces":["server"],"scripts":{"test":"npm test -w server","start:server":"npm start -w server"}}
+{"name":"@friends/server","version":"0.1.0","type":"module","scripts":{"start":"node src.js","test":"node --test test.js"},"dependencies":{"bcryptjs":"^2.4.3","express":"^4.21.2","express-rate-limit":"^7.5.0","jsonwebtoken":"^9.0.2","pg":"^8.13.1","ws":"^8.18.0"}}

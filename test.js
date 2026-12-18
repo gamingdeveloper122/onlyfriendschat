@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {normalizeNumber,username,password,displayName,uuid} from './validation.js';
+test('normalizes internal numbers without requiring a SIM',()=>{assert.equal(normalizeNumber('+92 301 2636957'),'+923012636957');assert.equal(normalizeNumber('+92 000 0000000'),'+920000000000');assert.equal(normalizeNumber('1234567'),null);assert.equal(normalizeNumber('+92x1234567'),null);});
+test('validates account fields',()=>{assert.equal(username('ali123'),'ali123');assert.equal(username('Ali'),null);assert.equal(displayName(' Ali '),'Ali');assert.equal(password('short'),false);assert.equal(password('long-enough-password'),true);assert.equal(password('a'.repeat(73)),false);});
+test('validates IDs',()=>{assert.equal(uuid('03d8b20b-bcf0-40e9-9590-1f81f5e1ecf5'),true);assert.equal(uuid('bad'),false);});
